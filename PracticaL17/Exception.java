@@ -14,11 +14,12 @@ public class Exception
         } 
         catch (ArithmeticException e) 
         {
-            System.out.println("1. ArithmeticException caught: Cannot divide by zero.");
+            //System.out.println("1. ArithmeticException caught: Cannot divide by zero.");
+            System.out.println(e.getMessage());
         }
 
         // 2. NullPointerException
-        try 
+       try 
         {
             String text = null;
             System.out.println("Length: " + text.length()); // Calling method on null object
